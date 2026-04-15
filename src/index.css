@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  
+  --color-bg: #0A0512;
+  --color-primary: #6B38FB;
+  --color-accent: #C8B1FF;
+  --color-border: rgba(255, 255, 255, 0.1);
+  --color-glass: rgba(255, 255, 255, 0.03);
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-white overflow-hidden min-h-screen relative;
+    background-image: radial-gradient(circle at 50% -20%, #201040 0%, transparent 70%), 
+                      radial-gradient(circle at 10% 80%, #150830 0%, transparent 40%);
+  }
+}
+
+@layer components {
+  .quantum-grid {
+    @apply absolute inset-0 opacity-30 pointer-events-none;
+    background-image: radial-gradient(rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+    background-size: 40px 40px;
+    z-index: 0;
+  }
+
+  .glass-panel {
+    @apply bg-glass backdrop-blur-[15px] border border-border rounded-[24px] shadow-2xl;
+  }
+
+  .neon-glow {
+    @apply shadow-[0_0_15px_rgba(107,56,251,0.6)];
+  }
+
+  .btn-quantum {
+    @apply relative overflow-hidden px-6 py-4 rounded-xl font-bold transition-all duration-200
+           bg-white/5 border border-border hover:bg-primary/20 hover:border-primary
+           hover:shadow-[0_0_15px_rgba(107,56,251,0.6)] active:scale-[0.98] flex items-center justify-center gap-3;
+  }
+
+  .btn-quantum-primary {
+    @apply bg-primary/80 border-primary hover:bg-primary hover:shadow-[0_0_25px_rgba(107,56,251,0.8)];
+  }
+
+  .stat-label {
+    @apply text-[11px] uppercase text-accent/60 font-bold tracking-[0.1em];
+  }
+
+  .stat-value {
+    @apply text-2xl font-bold;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(107, 56, 251, 0.3);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(107, 56, 251, 0.5);
+}

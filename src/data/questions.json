@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "topic": "History & Science",
+    "category": "History of Algeria | تاريخ الجزائر",
+    "question": "Who is the national hero of the Algerian resistance against French colonization in the 19th century? | من هو البطل القومي للمقاومة الجزائرية ضد الاستعمار الفرنسي في القرن التاسع عشر؟",
+    "options": ["Emir Abdelkader | الأمير عبد القادر", "Ahmed Bey | أحمد باي", "Lalla Fatma N'Soumer | لالة فاطمة نسومر", "Mustapha Ben Boulaid | مصطفى بن بولعيد"],
+    "answer": "Emir Abdelkader | الأمير عبد القادر"
+  },
+  {
+    "id": 2,
+    "topic": "History & Science",
+    "category": "Scientists & Thinkers | علماء ومفكرون",
+    "question": "Which prominent Algerian scholar founded the Association of Algerian Muslim Ulema? | أي عالم جزائري بارز أسس جمعية العلماء المسلمين الجزائريين؟",
+    "options": ["Abdelhamid Ben Badis | عبد الحميد بن باديس", "Malek Bennabi | مالك بن نبي", "Mouloud Feraoun | مولود فرعون", "Assia Djebar | آسيا جبار"],
+    "answer": "Abdelhamid Ben Badis | عبد الحميد بن باديس"
+  },
+  {
+    "id": 3,
+    "topic": "IT",
+    "category": "Computer Science | علوم الحاسوب",
+    "question": "What does 'CPU' stand for in computer architecture? | ماذا يعني اختصار 'CPU' في هندسة الحاسوب؟",
+    "options": ["Central Processing Unit | وحدة المعالجة المركزية", "Computer Personal Unit | وحدة الكمبيوتر الشخصية", "Central Power Utility | أداة الطاقة المركزية", "Core Processing User | معالج النواة للمستخدم"],
+    "answer": "Central Processing Unit | وحدة المعالجة المركزية"
+  },
+  {
+    "id": 4,
+    "topic": "Riddles",
+    "category": "Logic Puzzles | ألغاز منطقية",
+    "question": "If all Bloops are Razzies and all Razzies are Lazzies, then all Bloops are definitely Lazzies. | إذا كانت كل الـ Bloops هي Razzies وكل الـ Razzies هي Lazzies، فإن كل الـ Bloops هي بالتأكيد Lazzies.",
+    "options": ["True | صحيح", "False | خطأ", "Maybe | ربما", "Depends on the Bloops | يعتمد على الـ Bloops"],
+    "answer": "True | صحيح"
+  },
+  {
+    "id": 5,
+    "topic": "Club",
+    "category": "Quantum Code Club | نادي كوانتوم كود",
+    "question": "Where is the Quantum Code Club located? | أين يقع مقر نادي كوانتوم كود؟",
+    "options": ["University Center El Bayadh | المركز الجامعي البيض", "University of Algiers | جامعة الجزائر", "USTHB | جامعة هواري بومدين", "University of Oran | جامعة وهران"],
+    "answer": "University Center El Bayadh | المركز الجامعي البيض"
+  },
+  {
+    "id": 6,
+    "topic": "Coding",
+    "category": "Coding | البرمجة",
+    "question": "Which programming language is often called the 'mother of all languages'? | أي لغة برمجة غالباً ما تسمى 'أم اللغات'؟",
+    "options": ["C | لغة سي", "Python | بايثون", "Java | جافا", "Assembly | لغة التجميع"],
+    "answer": "C | لغة سي"
+  },
+  {
+    "id": 7,
+    "topic": "History & Science",
+    "category": "History of Algeria | تاريخ الجزائر",
+    "question": "In which year did Algeria gain its independence? | في أي عام نالت الجزائر استقلالها؟",
+    "options": ["1962", "1954", "1960", "1965"],
+    "answer": "1962"
+  },
+  {
+    "id": 8,
+    "topic": "Club",
+    "category": "Quantum Code Club | نادي كوانتوم كود",
+    "question": "What is the primary mission of the Quantum Code Club? | ما هي المهمة الأساسية لنادي كوانتوم كود؟",
+    "options": ["Empowering tech minds | تمكين العقول التقنية", "Playing video games | لعب ألعاب الفيديو", "Selling hardware | بيع الأجهزة", "Teaching history | تدريس التاريخ"],
+    "answer": "Empowering tech minds | تمكين العقول التقنية"
+  },
+  {
+    "id": 9,
+    "topic": "History & Science",
+    "category": "Quantum Physics | فيزياء الكم",
+    "question": "What is the basic unit of light in quantum theory? | ما هي الوحدة الأساسية للضوء في نظرية الكم؟",
+    "options": ["Proton | بروتون", "Neutron | نيترون", "Photon | فوتون", "Electron | إلكترون"],
+    "answer": "Photon | فوتون"
+  },
+  {
+    "id": 10,
+    "topic": "IT",
+    "category": "Computer Science | علوم الحاسوب",
+    "question": "Which data structure follows the LIFO (Last In First Out) principle? | أي هيكل بيانات يتبع مبدأ 'آخر من يدخل هو أول من يخرج'؟",
+    "options": ["Queue | طابور", "Stack | مكدس", "Linked List | قائمة مرتبطة", "Tree | شجرة"],
+    "answer": "Stack | مكدس"
+  },
+  {
+    "id": 11,
+    "topic": "IT",
+    "category": "Technology | تقنية",
+    "question": "Who is known as the father of the World Wide Web? | من يعرف بأنه 'أبو الشبكة العنكبوتية العالمية'؟",
+    "options": ["Bill Gates | بيل غيتس", "Steve Jobs | ستيف جوبز", "Tim Berners-Lee | تيم بيرنرز لي", "Alan Turing | آلان تورينج"],
+    "answer": "Tim Berners-Lee | تيم بيرنرز لي"
+  },
+  {
+    "id": 12,
+    "topic": "Riddles",
+    "category": "Logic | منطق",
+    "question": "If all A are B, and all B are C, then all A are C. This is an example of: | إذا كان كل أ هو ب، وكل ب هو ج، فإن كل أ هو ج. هذا مثال على:",
+    "options": ["Induction | استقراء", "Syllogism | قياس منطقي", "Paradox | مفارقة", "Fallacy | مغالطة"],
+    "answer": "Syllogism | قياس منطقي"
+  },
+  {
+    "id": 13,
+    "topic": "IT",
+    "category": "Quantum Computing | حوسبة الكم",
+    "question": "What is the quantum equivalent of a classical bit? | ما هو المعادل الكمي للبت الكلاسيكي؟",
+    "options": ["Q-Bit | كيو-بت", "Qubit | كيوبت", "Quantum Bit | بت كمي", "All of above | كل ما سبق"],
+    "answer": "All of above | كل ما سبق"
+  },
+  {
+    "id": 14,
+    "topic": "IT",
+    "category": "Artificial Intelligence | الذكاء الاصطناعي",
+    "question": "What does 'ML' stand for in technology? | ماذا يعني اختصار 'ML' في التكنولوجيا؟",
+    "options": ["Machine Learning | تعلم الآلة", "Main Logic | المنطق الرئيسي", "Meta Language | لغة ميتا", "Mobile Link | رابط الهاتف"],
+    "answer": "Machine Learning | تعلم الآلة"
+  },
+  {
+    "id": 15,
+    "topic": "IT",
+    "category": "Cybersecurity | الأمن السيبراني",
+    "question": "What is the primary purpose of a Firewall? | ما هو الغرض الأساسي من جدار الحماية؟",
+    "options": ["Speed up internet | تسريع الإنترنت", "Block unauthorized access | منع الوصول غير المصرح به", "Store passwords | تخزين كلمات المرور", "Clean viruses | تنظيف الفيروسات"],
+    "answer": "Block unauthorized access | منع الوصول غير المصرح به"
+  },
+  {
+    "id": 16,
+    "topic": "History & Science",
+    "category": "History of Science | تاريخ العلم",
+    "question": "Which scientist developed the theory of general relativity? | أي عالم طور نظرية النسبية العامة؟",
+    "options": ["Isaac Newton | إسحاق نيوتن", "Albert Einstein | ألبرت أينشتاين", "Nikola Tesla | نيكولا تسلا", "Marie Curie | ماري كوري"],
+    "answer": "Albert Einstein | ألبرت أينشتاين"
+  },
+  {
+    "id": 17,
+    "topic": "Coding",
+    "category": "Coding | البرمجة",
+    "question": "What does 'HTML' stand for? | ماذا يعني اختصار 'HTML'؟",
+    "options": ["HyperText Markup Language | لغة توصيف النص الفائق", "High Tech Modern Language | لغة حديثة عالية التقنية", "Hyperlink Text Management | إدارة نص الارتباط التشعبي", "Home Tool Markup Language | لغة توصيف أداة المنزل"],
+    "answer": "HyperText Markup Language | لغة توصيف النص الفائق"
+  },
+  {
+    "id": 18,
+    "topic": "Coding",
+    "category": "Coding | البرمجة",
+    "question": "Which of these is NOT a programming language? | أي من هذه ليست لغة برمجة؟",
+    "options": ["Python | بايثون", "Java | جافا", "HTML | إتش تي إم إل", "C++ | سي بلس بلس"],
+    "answer": "HTML | إتش تي إم إل"
+  },
+  {
+    "id": 19,
+    "topic": "Riddles",
+    "category": "Riddles | ألغاز",
+    "question": "What has keys but can't open locks? | ما الذي له مفاتيح ولكنه لا يفتح الأقفال؟",
+    "options": ["Piano | بيانو", "Map | خريطة", "Book | كتاب", "Clock | ساعة"],
+    "answer": "Piano | بيانو"
+  },
+  {
+    "id": 20,
+    "topic": "Riddles",
+    "category": "Riddles | ألغاز",
+    "question": "The more of this there is, the less you see. What is it? | كلما زاد هذا، قل ما تراه. ما هو؟",
+    "options": ["Darkness | الظلام", "Light | الضوء", "Fog | الضباب", "Smoke | الدخان"],
+    "answer": "Darkness | الظلام"
+  },
+  {
+    "id": 21,
+    "topic": "IT",
+    "category": "Networking | الشبكات",
+    "question": "What does 'IP' stand for in networking? | ماذا يعني اختصار 'IP' في الشبكات؟",
+    "options": ["Internet Protocol | بروتوكول الإنترنت", "Internal Process | عملية داخلية", "Index Page | صفحة الفهرس", "Instant Port | منفذ فوري"],
+    "answer": "Internet Protocol | بروتوكول الإنترنت"
+  },
+  {
+    "id": 22,
+    "topic": "Coding",
+    "category": "Algorithms | الخوارزميات",
+    "question": "What is a 'Binary Search'? | ما هو 'البحث الثنائي'؟",
+    "options": ["Searching in a sorted list | البحث في قائمة مرتبة", "Searching in a random list | البحث في قائمة عشوائية", "Searching for zeros and ones | البحث عن الأصفار والآحاد", "Searching in a circle | البحث في دائرة"],
+    "answer": "Searching in a sorted list | البحث في قائمة مرتبة"
+  },
+  {
+    "id": 23,
+    "topic": "History & Science",
+    "category": "Space | الفضاء",
+    "question": "Which planet is known as the Red Planet? | أي كوكب يعرف بالكوكب الأحمر؟",
+    "options": ["Mars | المريخ", "Venus | الزهرة", "Jupiter | المشتري", "Saturn | زحل"],
+    "answer": "Mars | المريخ"
+  },
+  {
+    "id": 24,
+    "topic": "Club",
+    "category": "Quantum Code Club | نادي كوانتوم كود",
+    "question": "Who can join the Quantum Code Club? | من يمكنه الانضمام إلى نادي كوانتوم كود؟",
+    "options": ["All students | جميع الطلاب", "Only IT students | طلاب تكنولوجيا المعلومات فقط", "Only professors | الأساتذة فقط", "Only Algerians | الجزائريون فقط"],
+    "answer": "All students | جميع الطلاب"
+  },
+  {
+    "id": 25,
+    "topic": "Riddles",
+    "category": "Logic | منطق",
+    "question": "What comes once in a minute, twice in a moment, but never in a thousand years? | ما الذي يأتي مرة في الدقيقة، ومرتين في اللحظة، ولكن ليس في ألف سنة؟",
+    "options": ["The letter M | حرف الميم", "The letter A | حرف الألف", "A second | ثانية", "The sun | الشمس"],
+    "answer": "The letter M | حرف الميم"
+  },
+  {
+    "id": 26,
+    "topic": "IT",
+    "category": "Hardware | الأجهزة",
+    "question": "What is the main circuit board of a computer called? | ما هو اسم لوحة الدائرة الرئيسية للكمبيوتر؟",
+    "options": ["Motherboard | اللوحة الأم", "Hard Drive | القرص الصلب", "RAM | ذاكرة الوصول العشوائي", "Graphics Card | بطاقة الرسوميات"],
+    "answer": "Motherboard | اللوحة الأم"
+  },
+  {
+    "id": 27,
+    "topic": "Coding",
+    "category": "Web Development | تطوير الويب",
+    "question": "Which CSS property is used to change the text color? | أي خاصية CSS تستخدم لتغيير لون النص؟",
+    "options": ["color", "text-color", "font-color", "background-color"],
+    "answer": "color"
+  },
+  {
+    "id": 28,
+    "topic": "History & Science",
+    "category": "Biology | علم الأحياء",
+    "question": "What is the 'powerhouse' of the cell? | ما هو 'بيت الطاقة' في الخلية؟",
+    "options": ["Mitochondria | الميتوكوندريا", "Nucleus | النواة", "Ribosome | الريبوسوم", "Cytoplasm | السيتوبلازم"],
+    "answer": "Mitochondria | الميتوكوندريا"
+  },
+  {
+    "id": 29,
+    "topic": "Club",
+    "category": "Quantum Code Club | نادي كوانتوم كود",
+    "question": "What color is primarily associated with the Quantum Code Club logo? | ما هو اللون المرتبط بشكل أساسي بشعار نادي كوانتوم كود؟",
+    "options": ["Purple | الأرجواني", "Red | الأحمر", "Green | الأخضر", "Yellow | الأصفر"],
+    "answer": "Purple | الأرجواني"
+  },
+  {
+    "id": 30,
+    "topic": "Riddles",
+    "category": "Logic | منطق",
+    "question": "I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I? | أتحدث بدون فم وأسمع بدون أذنين. ليس لدي جسد، لكني أبعث حياً مع الريح. من أنا؟",
+    "options": ["An echo | صدى", "A cloud | سحابة", "A shadow | ظل", "A whistle | صفارة"],
+    "answer": "An echo | صدى"
+  }
+]
